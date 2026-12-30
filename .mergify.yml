@@ -16,3 +16,7 @@ queue_rules:
     batch_size: 1
     queue_conditions:
       - check-success = ci
+
+merge_queue:
+  max_parallel_checks: 1
+  mode: serial
